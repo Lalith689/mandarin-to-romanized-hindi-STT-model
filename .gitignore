@@ -1,0 +1,25 @@
+# Python & virtual environments
+.venv/
+.venv-gpu/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Local Hugging Face & model caches
+**/.cache/
+models/**/.cache/
+
+# Model weight directories downloaded by download_models.py (exceed GitHub 100 MB limit / contain HF LFS metadata)
+models/cn-multidialect-asr/
+models/qwen2.5-0.5b/
+models/nllb-ct2-int8/
+models/sensevoice/model.int8.onnx
+models/separator/mossformer2_ss_16k.onnx
+
+# Local runtime scratch & recordings
+test_mic.wav
+*.log
+.DS_Store
+Thumbs.db
