@@ -17,9 +17,18 @@ models/qwen2.5-0.5b/
 models/nllb-ct2-int8/
 models/sensevoice/model.int8.onnx
 models/separator/mossformer2_ss_16k.onnx
+models/_cache/
+models/asr/
+models/mt/
+models/lid/
+models/vad/silero_vad_v5.onnx
+models/denoiser/dpdfnet4.onnx
+models/manifest.json
 
-# Local runtime scratch & recordings
+# Local runtime scratch, benchmarks & recordings
 test_mic.wav
+bench_*.json
+benchmark_*.json
 *.log
 .DS_Store
 Thumbs.db
